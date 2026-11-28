@@ -92,6 +92,5 @@ SAP S/4HANA, Odoo
 
 ## Contact
 
-- Email: [almendarez1002@gmail.com](mailto:almendarez1002@gmail.com)
-- Academic Email: [jose.almendarez@iteso.mx](mailto:jose.almendarez@iteso.mx)
+- Email: [jose.almendarez@iteso.mx](mailto:jose.almendarez@iteso.mx)
 - LinkedIn: [José Luis Almendarez](https://www.linkedin.com/in/jose-luis-almendarez/)
