@@ -5,7 +5,7 @@ Data Science and Engineering professional focused on machine learning, data engi
 ## 🚀 Selected Projects
 
 - 📊 [Enterprise Data Automation](https://github.com/JLuisAlmendarez/enterprise-data-automation) — End-to-end BI automation using Microsoft Fabric, Power Platform, n8n and LLM APIs.
-- ⚙️ [Streaming Lakehouse](https://github.com/JLuisAlmendarez/orders-pipeline) — Event-driven data engineering pipeline using Kafka, Spark Structured Streaming, Delta Lake, dbt, and Airflow.
+- ⚙️ [Streaming Lakehouse](https://github.com/JLuisAlmendarez/orders-pipeline) — Data engineering pipeline using Kafka, Spark Structured Streaming, Delta Lake, dbt, and Airflow.
 - ☁️ [Cloud ML Pipeline](https://github.com/JLuisAlmendarez/cloud-ml-pipeline) — Containerized machine learning application integrating AWS, Databricks, and Streamlit.
 - 🏙️ [Urban Data Analysis](https://github.com/JLuisAlmendarez/urban-data-analysis-dhdu) — Statistical analysis, data preparation, and data analysis.
 - 🗳️ [Signa-Lab INE Debate 2024](https://github.com/JLuisAlmendarez/signalab-ine-debate2024) — NLP research using embeddings, dimensionality reduction, clustering, and semantic analysis.
