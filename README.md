@@ -55,6 +55,9 @@ Data Science and Engineering professional focused on machine learning, data engi
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-A65E2E?style=flat-square)
 ![FastAPI + Pydantic](https://img.shields.io/badge/FastAPI%20%2B%20Pydantic-A65E2E?style=flat-square&logo=fastapi&logoColor=white)
 ![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-A65E2E?style=flat-square&logo=github&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-A65E2E?style=flat-square&logo=pytest&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-A65E2E?style=flat-square&logo=ruff&logoColor=white)
+![Pyright](https://img.shields.io/badge/Pyright-A65E2E?style=flat-square&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-A65E2E?style=flat-square&logo=jupyter&logoColor=white)
 ![HTML & CSS](https://img.shields.io/badge/HTML%20%26%20CSS-A65E2E?style=flat-square&logo=html5&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-A65E2E?style=flat-square&logo=n8n&logoColor=white)
@@ -86,8 +89,7 @@ SAP S/4HANA, Odoo
 
 
 ### Software
-![pytest](https://img.shields.io/badge/pytest-A65E2E?style=flat-square&logo=pytest&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-A65E2E?style=flat-square&logo=ruff&logoColor=white)
+
 -->
 
 ## Contact
