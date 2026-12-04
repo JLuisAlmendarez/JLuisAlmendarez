@@ -57,7 +57,7 @@ Data Science and Engineering professional focused on machine learning, data engi
 ![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-A65E2E?style=flat-square&logo=github&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-A65E2E?style=flat-square&logo=pytest&logoColor=white)
 ![Ruff](https://img.shields.io/badge/Ruff-A65E2E?style=flat-square&logo=ruff&logoColor=white)
-![Pyright](https://img.shields.io/badge/Pyright-A65E2E?style=flat-square&logo=python&logoColor=white)
+![Pyright](https://img.shields.io/badge/Pyright-A65E2E?style=flat-square&logo=microsoft&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-A65E2E?style=flat-square&logo=jupyter&logoColor=white)
 ![HTML & CSS](https://img.shields.io/badge/HTML%20%26%20CSS-A65E2E?style=flat-square&logo=html5&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-A65E2E?style=flat-square&logo=n8n&logoColor=white)
@@ -69,14 +69,13 @@ Data Science and Engineering professional focused on machine learning, data engi
 ![Power Apps](https://img.shields.io/badge/Power%20Apps-858585?style=flat-square&logo=powerapps&logoColor=white)
 ![Metabase](https://img.shields.io/badge/Metabase-858585?style=flat-square&logo=metabase&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-858585?style=flat-square&logo=streamlit&logoColor=white)
-
 <!-- Technologies and tools to add as practical experience grows
 
 ### Programming Languages
 C++, Rust, Julia, Go, Scala, Kotlin, Perl, C#, TypeScript
 
 ### AI & Machine Learning
-ONNX, LangChain, DeepEval, Langfuse, Evidently, Ray, vLLM
+ONNX,  Evidently, Ray, vLLM
 
 ### Data Engineering & Platforms
 pgvector, Redis, DVC, Great Expectations, Apache Iceberg
@@ -88,8 +87,8 @@ Nginx, OpenTelemetry, Prometheus, Grafana Stack (Loki, Tempo), Azure, GCP, OpenB
 SAP S/4HANA, Odoo
 
 
-### Software
-
+### Soon
+LangChain, DeepEval, Langfuse
 -->
 
 ## Contact
