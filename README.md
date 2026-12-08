@@ -4,6 +4,7 @@ Data Science and Engineering professional focused on machine learning, data engi
 
 ## 🚀 Selected Projects
 
+- 🤖 [Agentic RAG](https://github.com/JLuisAlmendarez/rag-fiscal-mx) — Agentic legal RAG over Mexican federal statutes using LangGraph, pgvector, DeepEval, and Langfuse.
 - 📊 [Enterprise Data Automation](https://github.com/JLuisAlmendarez/enterprise-data-automation) — End-to-end BI automation using Microsoft Fabric, Power Platform, n8n and LLM APIs.
 - ⚙️ [Streaming Lakehouse](https://github.com/JLuisAlmendarez/orders-pipeline) — Data engineering pipeline using Kafka, Spark Structured Streaming, Delta Lake, dbt, and Airflow.
 - ☁️ [Cloud ML Pipeline](https://github.com/JLuisAlmendarez/cloud-ml-pipeline) — Containerized machine learning application integrating AWS, Databricks, and Streamlit.
@@ -27,9 +28,12 @@ Data Science and Engineering professional focused on machine learning, data engi
 ![MLflow](https://img.shields.io/badge/MLflow-8952C7?style=flat-square&logo=mlflow&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-8952C7?style=flat-square&logo=huggingface&logoColor=white)
 ![LLM APIs](https://img.shields.io/badge/LLM%20APIs%20(Claude%20%26%20Gemini)-8952C7?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-8952C7?style=flat-square&logo=langchain&logoColor=white)
+![DeepEval](https://img.shields.io/badge/DeepEval-8952C7?style=flat-square)
+![Langfuse](https://img.shields.io/badge/Langfuse-8952C7?style=flat-square)
 
 ### Data Engineering & Platforms
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F0B429?style=flat-square&logo=postgresql&logoColor=black)
+![PostgreSQL + pgvector](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-F0B429?style=flat-square&logo=postgresql&logoColor=black)
 ![MongoDB](https://img.shields.io/badge/MongoDB-F0B429?style=flat-square&logo=mongodb&logoColor=black)
 ![Neo4j](https://img.shields.io/badge/Neo4j-F0B429?style=flat-square&logo=neo4j&logoColor=black)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-F0B429?style=flat-square&logo=microsoftfabric&logoColor=black)
@@ -78,7 +82,7 @@ C++, Rust, Julia, Go, Scala, Kotlin, Perl, C#, TypeScript
 ONNX,  Evidently, Ray, vLLM
 
 ### Data Engineering & Platforms
-pgvector, Redis, DVC, Great Expectations, Apache Iceberg
+Redis, DVC, Great Expectations, Apache Iceberg
 
 ### Cloud & DevOps
 Nginx, OpenTelemetry, Prometheus, Grafana Stack (Loki, Tempo), Azure, GCP, OpenBao, Vault, Kubernetes, Helm, Argo CD
@@ -86,9 +90,6 @@ Nginx, OpenTelemetry, Prometheus, Grafana Stack (Loki, Tempo), Azure, GCP, OpenB
 ### Business Applications & Automation
 SAP S/4HANA, Odoo
 
-
-### Soon
-LangChain, DeepEval, Langfuse
 -->
 
 ## Contact
