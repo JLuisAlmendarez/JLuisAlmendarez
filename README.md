@@ -23,11 +23,11 @@ Data Science and Engineering professional focused on machine learning, data engi
 
 ### AI & Machine Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-8952C7?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn & XGBoost](https://img.shields.io/badge/Scikit--learn%20%26%20XGBoost-8952C7?style=flat-square&logo=scikitlearn&logoColor=white)
+![Scikit-learn, XGBoost & LightGBM](https://img.shields.io/badge/Scikit--learn%2C%20XGBoost%20%26%20LightGBM-8952C7?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Optuna](https://img.shields.io/badge/Optuna-8952C7?style=flat-square&logo=optuna&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-8952C7?style=flat-square&logo=mlflow&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-8952C7?style=flat-square&logo=huggingface&logoColor=white)
-![LLM APIs](https://img.shields.io/badge/LLM%20APIs%20(Claude%20%26%20Gemini)-8952C7?style=flat-square)
+![LLM APIs](https://img.shields.io/badge/LLM%20APIs%20(Claude%2C%20Gemini%20%26%20OpenAI)-8952C7?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-8952C7?style=flat-square&logo=langchain&logoColor=white)
 ![DeepEval](https://img.shields.io/badge/DeepEval-8952C7?style=flat-square)
 ![Langfuse](https://img.shields.io/badge/Langfuse-8952C7?style=flat-square)
@@ -45,6 +45,7 @@ Data Science and Engineering professional focused on machine learning, data engi
 ![dbt](https://img.shields.io/badge/dbt-F0B429?style=flat-square&logo=dbt&logoColor=black)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-F0B429?style=flat-square&logo=apacheairflow&logoColor=black)
 ![Prefect](https://img.shields.io/badge/Prefect-F0B429?style=flat-square&logo=prefect&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-F0B429?style=flat-square&logo=pandas&logoColor=black)
 
 ### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-246B48?style=flat-square&logo=amazonaws&logoColor=white)
