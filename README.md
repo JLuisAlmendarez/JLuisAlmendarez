@@ -7,7 +7,7 @@ Data Science and Engineering professional focused on machine learning, data engi
 - 🤖 [Agentic RAG](https://github.com/JLuisAlmendarez/rag-fiscal-mx) — Agentic legal RAG over Mexican federal statutes using LangGraph, pgvector, DeepEval, and Langfuse.
 - 📊 [Enterprise Data Automation](https://github.com/JLuisAlmendarez/enterprise-data-automation) — End-to-end BI automation using Microsoft Fabric, Power Platform, n8n and LLM APIs.
 - ⚙️ [Streaming Lakehouse](https://github.com/JLuisAlmendarez/orders-pipeline) — Data engineering pipeline using Kafka, Spark Structured Streaming, Delta Lake, dbt, and Airflow.
-- ☁️ [Cloud ML Pipeline](https://github.com/JLuisAlmendarez/cloud-ml-pipeline) — Containerized machine learning application integrating AWS, Databricks, and Streamlit.
+- ☁️ [Cloud Feature Store and MLOps Pipeline](https://github.com/JLuisAlmendarez/grid-forecast-mlops) — End-to-end MLOps platform for regional electricity demand forecasting.
 - 🏙️ [Urban Data Analysis](https://github.com/JLuisAlmendarez/urban-data-analysis-dhdu) — Statistical analysis, data preparation, and data analysis.
 - 🗳️ [Signa-Lab INE Debate 2024](https://github.com/JLuisAlmendarez/signalab-ine-debate2024) — NLP research using embeddings, dimensionality reduction, clustering, and semantic analysis.
 
@@ -31,6 +31,8 @@ Data Science and Engineering professional focused on machine learning, data engi
 ![LangGraph](https://img.shields.io/badge/LangGraph-8952C7?style=flat-square&logo=langchain&logoColor=white)
 ![DeepEval](https://img.shields.io/badge/DeepEval-8952C7?style=flat-square)
 ![Langfuse](https://img.shields.io/badge/Langfuse-8952C7?style=flat-square)
+![ONNX](https://img.shields.io/badge/ONNX-8952C7?style=flat-square&logo=onnx&logoColor=white)
+![Evidently](https://img.shields.io/badge/Evidently-8952C7?style=flat-square&logo=evidently&logoColor=white)
 
 ### Data Engineering & Platforms
 ![PostgreSQL + pgvector](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-F0B429?style=flat-square&logo=postgresql&logoColor=black)
@@ -46,15 +48,30 @@ Data Science and Engineering professional focused on machine learning, data engi
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-F0B429?style=flat-square&logo=apacheairflow&logoColor=black)
 ![Prefect](https://img.shields.io/badge/Prefect-F0B429?style=flat-square&logo=prefect&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-F0B429?style=flat-square&logo=pandas&logoColor=black)
+![Redis](https://img.shields.io/badge/Redis-F0B429?style=flat-square&logo=redis&logoColor=black)
+![DVC](https://img.shields.io/badge/DVC-F0B429?style=flat-square&logo=dvc&logoColor=black)
 
 ### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-246B48?style=flat-square&logo=amazonaws&logoColor=white)
-![OpenTofu / Terraform](https://img.shields.io/badge/OpenTofu%20%2F%20Terraform-246B48?style=flat-square&logo=opentofu&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-246B48?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-246B48?style=flat-square&logo=googlecloud&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-246B48?style=flat-square&logo=opentofu&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-246B48?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-246B48?style=flat-square&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-246B48?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-246B48?style=flat-square&logo=githubactions&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-246B48?style=flat-square&logo=aqua&logoColor=white)
-![Linux & Bash](https://img.shields.io/badge/Linux%20%26%20Bash-246B48?style=flat-square&logo=linux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-246B48?style=flat-square&logo=linux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-246B48?style=flat-square&logo=gnubash&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-246B48?style=flat-square&logo=nginx&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-246B48?style=flat-square&logo=opentelemetry&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-246B48?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-246B48?style=flat-square&logo=grafana&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-246B48?style=flat-square&logo=grafana&logoColor=white)
+![Tempo](https://img.shields.io/badge/Tempo-246B48?style=flat-square&logo=grafana&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-246B48?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-246B48?style=flat-square&logo=helm&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-246B48?style=flat-square&logo=argo&logoColor=white)
 
 ### Software & Automation
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-A65E2E?style=flat-square)
@@ -80,13 +97,12 @@ Data Science and Engineering professional focused on machine learning, data engi
 C++, Rust, Julia, Go, Scala, Kotlin, Perl, C#, TypeScript
 
 ### AI & Machine Learning
-ONNX,  Evidently, Ray, vLLM
+, Ray, vLLM
 
 ### Data Engineering & Platforms
-Redis, DVC, Great Expectations, Apache Iceberg
+, Great Expectations, Apache Iceberg
 
 ### Cloud & DevOps
-Nginx, OpenTelemetry, Prometheus, Grafana Stack (Loki, Tempo), Azure, GCP, OpenBao, Vault, Kubernetes, Helm, Argo CD
 
 ### Business Applications & Automation
 SAP S/4HANA, Odoo
